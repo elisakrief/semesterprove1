@@ -1,0 +1,141 @@
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--cream);
+    border-bottom: 1px solid var(--line)
+}
+
+.site-header nav {
+    max-width: 1440px;
+    margin: auto;
+    padding: 0 var(--page-pad);
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px
+}
+
+.brand {
+    font-family: 'Cal Sans', Inter, sans-serif;
+    color: var(--red);
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    white-space: nowrap
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: clamp(15px, 3vw, 50px)
+}
+
+.nav-links a {
+    font-size: clamp(.9rem, 1.45vw, 1.3rem);
+    padding: 10px 0;
+    border-bottom: 2px solid transparent
+}
+
+.nav-links a[aria-current] {
+    color: var(--red)
+}
+
+.button {
+    background: var(--button);
+    color: var(--cream);
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 20px 30px;
+    font-weight: 600;
+    min-height: 50px
+}
+
+.button span, .contact-row a span {
+    display: inline-block;
+    transition: transform 150ms ease-out
+}
+
+.site-footer {
+    border-top: 2px solid var(--red);
+    padding: 60px var(--page-pad)
+}
+
+.footer-inner {
+    max-width: 1376px;
+    margin: auto;
+    display: grid;
+    grid-template-columns:1fr 1fr;
+    gap: 20px;
+    align-items: center
+}
+
+.footer-inner h2 {
+    color: var(--red);
+    margin: 0
+}
+
+.footer-inner p {
+    font-size: 1.3rem
+}
+
+.footer-inner .button {
+    justify-self: start
+}
+
+.footer-email {
+    color: var(--red);
+    font-weight: 600
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .button:hover {
+        background: #8e1420
+    }
+
+    .button:hover span, .contact-row a:hover span {
+        transform: translateX(8px)
+    }
+
+    .nav-links a:hover {
+        border-bottom-color: var(--red)
+    }
+}
+
+@media (max-width: 700px) {
+    .site-header nav {
+        display: block;
+        min-height: 115px;
+        padding-top: 10px
+    }
+
+    .brand {
+        display: block;
+        height: 54px
+    }
+
+    .nav-links {
+        border-top: 1px solid var(--line);
+        justify-content: space-between;
+        gap: 6px
+    }
+
+    .nav-links a {
+        font-size: 13px;
+        white-space: nowrap
+    }
+
+    .footer-inner {
+        grid-template-columns:1fr
+    }
+
+    .site-footer {
+        padding: 32px 20px
+    }
+
+    .footer-inner .button {
+        width: 100%
+    }
+}

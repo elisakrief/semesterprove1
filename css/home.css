@@ -1,0 +1,224 @@
+.home-hero {
+    height: 100svh;
+    min-height: 650px;
+    position: relative;
+    background: #d7d1cb url('../images/b4ca2686efd98692.png') center center/cover no-repeat;
+    color: var(--red)
+}
+
+.hero-meta {
+    display: flex;
+    justify-content: space-between;
+    padding: 27px var(--page-pad);
+    font-size: 14px;
+    font-weight: 500
+}
+
+.screen-title {
+    position: absolute;
+    left: 50%;
+    top: 32%;
+    transform: translate(-50%, -10%);
+    text-align: center;
+    font-size: clamp(2.5rem, 5.4vw, 6rem);
+    line-height: .98;
+    width: 36%;
+    animation: screen-enter 1s ease-out both
+}
+
+.screen-title span {
+    font-size: .55em
+}
+
+.scroll-link {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 15px
+}
+
+.home-intro {
+    max-width: 1440px;
+    margin: auto;
+    padding: clamp(40px, 7vw, 100px) var(--page-pad);
+    display: grid;
+    grid-template-columns:1fr 1fr;
+    gap: 25px
+}
+
+.home-intro h2, .skills h2 {
+    color: var(--red)
+}
+
+.home-intro p {
+    font-size: clamp(1.1rem, 2vw, 2rem)
+}
+
+.home-intro .button {
+    grid-column: 2;
+    justify-self: start
+}
+
+.band-heading {
+    background: var(--red);
+    color: var(--cream);
+    text-align: center;
+    padding: 24px;
+    margin: 0;
+    font-size: clamp(1.9rem, 4vw, 4rem)
+}
+
+.project-archive {
+    max-width: 1312px;
+    margin: 40px auto 100px;
+    padding: 0 var(--page-pad)
+}
+
+.project-tabs {
+    display: grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap: 3px
+}
+
+.project-tabs button {
+    border: 0;
+    border-radius: 16px 16px 0 0;
+    padding: 20px 8px;
+    background: #e9e3da;
+    font-weight: 600;
+    min-height: 65px
+}
+
+.project-tabs button[aria-selected=true] {
+    background: var(--red);
+    color: var(--cream)
+}
+
+.project-panels {
+    background: var(--red);
+    padding: 15px;
+    border-radius: 0 0 16px 16px
+}
+
+.project-panel {
+    background: var(--cream);
+    border-radius: 8px;
+    padding: clamp(15px, 3vw, 45px);
+    display: grid;
+    grid-template-columns:1fr 1fr;
+    align-items: center;
+    gap: 40px
+}
+
+.project-panel[hidden] {
+    display: none
+}
+
+.project-panel img {
+    width: 100%;
+    height: 430px;
+    object-fit: contain;
+    background: #f4e4db
+}
+
+.project-panel h3 {
+    font-size: clamp(2rem, 4vw, 4rem)
+}
+
+.project-panel .eyebrow {
+    color: var(--red)
+}
+
+.skills {
+    text-align: center;
+    padding-bottom: 70px
+}
+
+.skills h2 {
+    font-size: clamp(2rem, 4vw, 4rem)
+}
+
+.tools-banner {
+    background: var(--red);
+    color: var(--cream);
+    padding: 20px;
+    font-weight: 600;
+    font-size: clamp(.9rem, 1.6vw, 1.4rem)
+}
+
+.skills > p {
+    max-width: 950px;
+    margin: 25px auto;
+    padding: 0 20px
+}
+
+@media (max-width: 700px) {
+    .home-hero {
+        height: 100svh;
+        min-height: 650px;
+        background-size: auto 100%;
+        background-position: center
+    }
+
+    .hero-meta {
+        font-size: 11px;
+        padding: 20px
+    }
+
+    .screen-title {
+        top: 43%;
+        width: 56%;
+        font-size: clamp(2rem, 9vw, 2.6rem)
+    }
+
+    .home-intro {
+        display: block;
+        padding: 28px 20px
+    }
+
+    .home-intro h2 {
+        font-size: 2.1rem
+    }
+
+    .home-intro p {
+        font-size: 17px
+    }
+
+    .home-intro .button {
+        width: 100%
+    }
+
+    .project-archive {
+        margin: 25px auto 60px
+    }
+
+    .project-tabs button {
+        font-size: 12px;
+        padding: 8px 2px
+    }
+
+    .project-panel {
+        display: block
+    }
+
+    .project-panel img {
+        height: 290px
+    }
+
+    .project-panel .button {
+        width: 100%
+    }
+}
+
+.home-hero {
+    position: sticky;
+    top: 0;
+    z-index: 0
+}
+
+body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
+    position: relative;
+    z-index: 1;
+    background: var(--cream)
+}
