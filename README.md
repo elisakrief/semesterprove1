@@ -14,13 +14,20 @@ panel på forsiden. Opdater også case-navigationen.
 ## Stil og medier
 
 Globale farver og typografi står i `css/style.css`. Fælles navigation, knapper og footer står i `css/components.css`.
-Siderne har egne CSS-filer. Primær rød er `#AB1512`, baggrund er `#FAF8F5`, knap er `#B51C26`. Figma bruger Cal Sans og
-Inter. Lokale fontfiler mangler; systemfonte bruges indtil licenserede filer lægges i `fonts/` og tilknyttes i CSS.
+Siderne har egne CSS-filer. Primær rød er `#AB1512`, baggrund er `#FAF8F5`, knap er `#B51C26`. Cal Sans og Inter
+indlæses fra Google Fonts i `css/style.css`. De blev kontrolleret som indlæste i Chrome. Lokale fontfiler er endnu
+ikke tilføjet, så skrifterne kræver netværksadgang.
 
 Originale Figma-billeder og SVG'er ligger i `images/`. De originale Figma-billeder er hentet lokalt, men
 billedplaceringer og beskæringer i cases kræver stadig fuld visuel sammenligning ved desktop og mobil. Enkelte
 Figma-illustrationer (bl.a. telefonen) er endnu ikke sammensat i HTML. Forsidens retro computer er
-`images/b4ca2686efd98692.png`.
+`images/b4ca2686efd98692.png`. Forsidens tre projektmapper bruger de kontrollerede Figma-billeder
+`images/c631d52ec2d0168d.png`, `images/flowers-storefront.png` og `images/51eeaed130a54692.png`.
+Mappens hjørner ligger som originale SVG-filer i `images/folder-corner*.svg`.
+
+Mobilvisningens Magasin Flowers-filmfelt er tomt i den nuværende Figma-ramme. Det er markeret som placeholder i
+`index.html`. `images/flowers-film-still.png` er en ensfarvet midlertidig PNG på 162 × 288 px. Erstat filen med det
+endelige stillbillede i samme format og størrelse uden kodeændringer. Det originale stillbillede mangler endnu.
 
 Kontaktoplysninger findes i `contact.html` og footer i alle sider. Navigation og footer skal opdateres i de enkelte
 HTML-filer, når fælles tekst eller links ændres.

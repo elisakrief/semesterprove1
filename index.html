@@ -14,10 +14,10 @@
     <link rel="stylesheet" href="css/animations.css">
     <script src="script.js" defer></script>
 </head>
-<body>
+<body class="home-page">
 <section class="home-hero" id="top">
     <div class="hero-meta"><span>ELISA KRIEF&nbsp; / &nbsp;2026</span><span>COPENHAGEN, DK</span></div>
-    <h1 class="screen-title">ELISA’S<br>PORTFOLIO<br><span>✱</span></h1><a class="scroll-link" href="#introduction">Scroll
+    <h1 class="screen-title">ELISA’S<br>PORTFOLIO<span>✱</span></h1><a class="scroll-link" href="#introduction">Scroll
     ↓</a></section>
 <header class="site-header">
     <nav aria-label="Main navigation"><a class="brand" href="index.html">ELISA ✱</a>
@@ -41,22 +41,28 @@
                 <button role="tab" aria-selected="false" aria-controls="project-sy" id="tab-sy">03 Sy-selv</button>
             </div>
             <div class="project-panels">
+                <span class="folder-corner folder-corner-top" aria-hidden="true"></span>
+                <span class="folder-corner folder-corner-left" aria-hidden="true"></span>
+                <span class="folder-corner folder-corner-right" aria-hidden="true"></span>
+                <span class="folder-paperclip" aria-hidden="true"></span>
                 <article class="project-panel" id="project-vaermed" role="tabpanel" aria-labelledby="tab-vaermed"
-                         hidden><img src="images/235cba59926a8d9e.png" alt="" loading="lazy">
+                         hidden><img src="images/c631d52ec2d0168d.png" alt="VærMed website preview" loading="lazy" width="844" height="976">
                     <div><p class="eyebrow">STUDENT PROJECT / 2026</p>
-                        <h3>VærMed</h3><a class="button" href="vaermed.html">View case <span>↗</span></a></div>
+                        <h3>VærMed</h3><p>UX/UI design &amp; web development</p><a class="button" href="vaermed.html">View case <span>↗</span></a></div>
                 </article>
                 <article class="project-panel" id="project-flowers" role="tabpanel" aria-labelledby="tab-flowers"><img
-                        src="images/79fa4f7eaa9726d2.png" alt="" loading="lazy">
+                        src="images/flowers-storefront.png" alt="Flowers Copenhagen storefront" loading="lazy" width="720" height="1280">
+                    <!-- The mobile film still is blank in the supplied Figma frame. -->
+                    <div class="mobile-film-placeholder" aria-hidden="true"></div>
                     <div><p class="eyebrow">CLIENT PROJECT / 2026</p>
                         <h3>Magasin Flowers</h3>
                         <p>Social media &amp; video production</p><a class="button" href="magasin-flowers.html">View
                             case <span>↗</span></a></div>
                 </article>
                 <article class="project-panel" id="project-sy" role="tabpanel" aria-labelledby="tab-sy" hidden><img
-                        src="images/51eeaed130a54692.png" alt="" loading="lazy">
+                        src="images/51eeaed130a54692.png" alt="Sy-selv website preview" loading="lazy" width="766" height="1044">
                     <div><p class="eyebrow">STUDENT PROJECT / 2026</p>
-                        <h3>Sy-selv</h3><a class="button" href="sy-selv.html">View case <span>↗</span></a></div>
+                        <h3>Sy-selv</h3><p>Visual identity &amp; web design</p><a class="button" href="sy-selv.html">View case <span>↗</span></a></div>
                 </article>
             </div>
         </div>
