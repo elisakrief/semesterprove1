@@ -6,6 +6,11 @@
     align-items: center
 }
 
+.case-page .eyebrow,
+.case-page .role-label {
+    color: var(--muted-ink)
+}
+
 .case-overview h1 {
     font-size: clamp(2.5rem, 5vw, 5rem)
 }
@@ -22,7 +27,7 @@
     padding: 50px 0;
     display: flex;
     justify-content: space-between;
-    color: var(--red);
+    color: var(--ink);
     font-size: clamp(1.1rem, 2vw, 2rem)
 }
 

@@ -17,16 +17,17 @@
 <body class="home-page">
 <section class="home-hero" id="top">
     <div class="hero-meta"><span>ELISA KRIEF&nbsp; / &nbsp;2026</span><span>COPENHAGEN, DK</span></div>
-    <h1 class="screen-title">ELISA’S<br>PORTFOLIO<span>✱</span></h1><a class="scroll-link" href="#introduction">Scroll
-    ↓</a></section>
+    <h1 class="screen-title" aria-label="ELISA’S PORTFOLIO"><span class="title-line" aria-hidden="true"><span>E</span><span>L</span><span>I</span><span>S</span><span>A</span><span>’</span><span>S</span></span><span class="title-line" aria-hidden="true"><span>P</span><span>O</span><span>R</span><span>T</span><span>F</span><span>O</span><span>L</span><span>I</span><span>O</span></span></h1>
+    <a class="scroll-link" href="#introduction">Scroll ↓</a>
+</section>
 <header class="site-header">
-    <nav aria-label="Main navigation"><a class="brand" href="index.html">ELISA ✱</a>
+    <nav aria-label="Main navigation"><a class="brand" href="index.html"><span>ELISA</span> ✱</a>
         <div class="nav-links"><a href="about.html">About me</a><a href="experience.html">Experience</a><a
                 href="index.html#projects">Projects</a><a href="contact.html">Contact ↗</a></div>
     </nav>
 </header>
 <main id="introduction">
-    <section class="home-intro"><h2>Nice to meet you ✱</h2>
+    <section class="home-intro"><h2><span>Nice to <span class="intro-star">✱</span></span><span>meet you</span></h2>
         <p>I’m Elisa, a multimedia design student based in Copenhagen with a background in social media marketing and
             e-commerce. I love working with brand identity, visual communication and creative campaigns.</p><a
                 class="button" href="about.html">More about me <span>↗</span></a></section>
@@ -46,37 +47,57 @@
                 <span class="folder-corner folder-corner-right" aria-hidden="true"></span>
                 <span class="folder-paperclip" aria-hidden="true"></span>
                 <article class="project-panel" id="project-vaermed" role="tabpanel" aria-labelledby="tab-vaermed"
-                         hidden><img src="images/c631d52ec2d0168d.png" alt="VærMed website preview" loading="lazy" width="844" height="976">
+                         hidden><div class="project-visual"><picture><source media="(max-width: 700px)" srcset="images/3e9bc21bf0ada9bb.png"><img src="images/c631d52ec2d0168d.png" alt="VærMed website preview" loading="lazy" width="844" height="976"></picture></div>
                     <div><p class="eyebrow">STUDENT PROJECT / 2026</p>
-                        <h3>VærMed</h3><p>UX/UI design &amp; web development</p><a class="button" href="vaermed.html">View case <span>↗</span></a></div>
+                        <h3>VærMed</h3><p>UX/UI design &amp;<br class="desktop-description-break"> web development</p><a class="button" href="vaermed.html">View case <span>↗</span></a></div>
                 </article>
-                <article class="project-panel" id="project-flowers" role="tabpanel" aria-labelledby="tab-flowers"><img
-                        src="images/flowers-storefront.png" alt="Flowers Copenhagen storefront" loading="lazy" width="720" height="1280">
+                <article class="project-panel" id="project-flowers" role="tabpanel" aria-labelledby="tab-flowers"><div class="project-visual"><img
+                        src="images/flowers-storefront.png" alt="Flowers Copenhagen storefront" loading="lazy" width="720" height="1280"></div>
                     <!-- The mobile film still is blank in the supplied Figma frame. -->
                     <div class="mobile-film-placeholder" aria-hidden="true"></div>
                     <div><p class="eyebrow">CLIENT PROJECT / 2026</p>
                         <h3>Magasin Flowers</h3>
-                        <p>Social media &amp; video production</p><a class="button" href="magasin-flowers.html">View
+                        <p>Social media &amp;<br class="desktop-description-break"> video production</p><a class="button" href="magasin-flowers.html">View
                             case <span>↗</span></a></div>
                 </article>
-                <article class="project-panel" id="project-sy" role="tabpanel" aria-labelledby="tab-sy" hidden><img
-                        src="images/51eeaed130a54692.png" alt="Sy-selv website preview" loading="lazy" width="766" height="1044">
+                <article class="project-panel" id="project-sy" role="tabpanel" aria-labelledby="tab-sy" hidden><div class="project-visual"><img
+                        src="images/51eeaed130a54692.png" alt="Sy-selv website preview" loading="lazy" width="766" height="1044"></div>
                     <div><p class="eyebrow">STUDENT PROJECT / 2026</p>
-                        <h3>Sy-selv</h3><p>Visual identity &amp; web design</p><a class="button" href="sy-selv.html">View case <span>↗</span></a></div>
+                        <h3>Sy-selv</h3><p>Visual identity &amp;<br class="desktop-description-break"> web design</p><a class="button" href="sy-selv.html">View case <span>↗</span></a></div>
                 </article>
             </div>
         </div>
     </section>
     <section class="skills"><h2>SKILLS &amp; TOOLS</h2>
-        <div class="tools-banner">Figma ✱ Illustrator ✱ Photoshop ✱ Canva ✱ CapCut ✱ Klaviyo ✱ Shopify</div>
-        <p>Branding ✱ Visual Communication ✱ Content Creation ✱ Creative Direction ✱ UI/UX ✱ Web Design ✱ Email
-            Marketing ✱ Social Media Marketing</p></section>
+        <div class="marquee tools-banner" aria-label="Figma, Illustrator, Photoshop, Canva, CapCut, Klaviyo, Shopify">
+            <div class="marquee-track">
+                <span class="marquee-group">Figma ✱ Illustrator ✱ Photoshop ✱ Canva ✱ CapCut ✱ Klaviyo ✱ Shopify ✱&nbsp;</span>
+                <span class="marquee-group" aria-hidden="true">Figma ✱ Illustrator ✱ Photoshop ✱ Canva ✱ CapCut ✱ Klaviyo ✱ Shopify ✱&nbsp;</span>
+                <span class="marquee-group" aria-hidden="true">Figma ✱ Illustrator ✱ Photoshop ✱ Canva ✱ CapCut ✱ Klaviyo ✱ Shopify ✱&nbsp;</span>
+            </div>
+        </div>
+        <div class="marquee disciplines-banner" aria-label="Branding, Visual Communication, Content Creation, Creative Direction, UI/UX, Web Design, Email Marketing, Social Media Marketing">
+            <div class="marquee-track">
+                <span class="marquee-group">Branding <span class="band-star">✱</span> Visual Communication <span class="band-star">✱</span> Content Creation <span class="band-star">✱</span> Creative Direction <span class="band-star">✱</span> UI/UX <span class="band-star">✱</span> Web Design <span class="band-star">✱</span> Email Marketing <span class="band-star">✱</span> Social Media Marketing <span class="band-star">✱</span>&nbsp;</span>
+                <span class="marquee-group" aria-hidden="true">Branding <span class="band-star">✱</span> Visual Communication <span class="band-star">✱</span> Content Creation <span class="band-star">✱</span> Creative Direction <span class="band-star">✱</span> UI/UX <span class="band-star">✱</span> Web Design <span class="band-star">✱</span> Email Marketing <span class="band-star">✱</span> Social Media Marketing <span class="band-star">✱</span>&nbsp;</span>
+                <span class="marquee-group" aria-hidden="true">Branding <span class="band-star">✱</span> Visual Communication <span class="band-star">✱</span> Content Creation <span class="band-star">✱</span> Creative Direction <span class="band-star">✱</span> UI/UX <span class="band-star">✱</span> Web Design <span class="band-star">✱</span> Email Marketing <span class="band-star">✱</span> Social Media Marketing <span class="band-star">✱</span>&nbsp;</span>
+            </div>
+        </div>
+    </section>
 </main>
-<footer class="site-footer">
-    <div class="footer-inner"><h2>LET’S TALK.</h2>
+<footer class="site-footer shared-footer">
+    <div class="footer-inner"><h2>LET’S TALK<span class="footer-star"> ✱</span><span class="footer-period">.</span></h2>
         <p>I’m looking for a creative internship in Copenhagen.</p><a class="button" href="contact.html">Get in touch
             <span>↗</span></a><a class="footer-email" href="mailto:elisa.hansen.krief@hotmail.com">elisa.hansen.krief@hotmail.com
-            ↗</a></div>
+            ↗</a>
+        <div class="footer-phone" aria-hidden="true">
+            <img class="phone-cord" src="images/fd9f7e2703407234.svg" alt="">
+            <img class="phone-body" src="images/faa46001da8b6fc3.svg" alt="">
+            <img class="phone-cradle" src="images/b5026e161b1a24ac.svg" alt="">
+            <img class="phone-dial" src="images/2bd01ce47b4926a7.svg" alt="">
+            <img class="phone-receiver" src="images/647adadf381a1e38.svg" alt="">
+        </div>
+    </div>
 </footer>
 </body>
 </html>

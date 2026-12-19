@@ -1,5 +1,5 @@
 .page-intro h1 {
-    color: var(--red)
+    color: var(--ink)
 }
 
 .standard-page:has(.portrait) .page-intro {

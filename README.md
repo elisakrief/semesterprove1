@@ -18,12 +18,20 @@ Siderne har egne CSS-filer. Primær rød er `#AB1512`, baggrund er `#FAF8F5`, kn
 indlæses fra Google Fonts i `css/style.css`. De blev kontrolleret som indlæste i Chrome. Lokale fontfiler er endnu
 ikke tilføjet, så skrifterne kræver netværksadgang.
 
-Originale Figma-billeder og SVG'er ligger i `images/`. De originale Figma-billeder er hentet lokalt, men
-billedplaceringer og beskæringer i cases kræver stadig fuld visuel sammenligning ved desktop og mobil. Enkelte
-Figma-illustrationer (bl.a. telefonen) er endnu ikke sammensat i HTML. Forsidens retro computer er
+De seneste Figma-farver er anvendt særskilt for overskrifter, labels, navigation, projekttekst og links. Den samme
+`shared-footer` bruges på alle syv sider, inklusive Kontakt. Telefonen er sammensat af lokale SVG-dele og ringer, når
+"Get in touch" holdes under musen på en enhed med hover.
+
+Originale Figma-billeder og SVG'er ligger i `images/`. Billedplaceringer og beskæringer i cases kræver stadig fuld
+visuel sammenligning ved desktop og mobil.
+Forsidens retro computer er
 `images/b4ca2686efd98692.png`. Forsidens tre projektmapper bruger de kontrollerede Figma-billeder
 `images/c631d52ec2d0168d.png`, `images/flowers-storefront.png` og `images/51eeaed130a54692.png`.
-Mappens hjørner ligger som originale SVG-filer i `images/folder-corner*.svg`.
+Mappens hjørner ligger som originale SVG-filer i `images/folder-corner*.svg`. De opdaterede blå, grønne og gule
+hjørner hedder `folder-corner-blue*.svg`, `folder-corner-updated-green*.svg` og
+`folder-corner-updated-yellow*.svg`. Forsidens titel skrives tegnvis, og de to tekstbånd kører uafhængigt. Figma
+angiver 20 sekunder for det øverste bånd; det nederste bånds 26 sekunder er en vurdering, da præcis timing ikke
+fremgik af Figma-data.
 
 Mobilvisningens Magasin Flowers-filmfelt er tomt i den nuværende Figma-ramme. Det er markeret som placeholder i
 `index.html`. `images/flowers-film-still.png` er en ensfarvet midlertidig PNG på 162 × 288 px. Erstat filen med det

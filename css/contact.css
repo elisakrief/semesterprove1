@@ -11,6 +11,7 @@
 }
 
 .contact-row > span {
+    color: var(--red);
     font-size: .9rem;
     font-weight: 600
 }
@@ -21,6 +22,10 @@
     gap: 15px;
     overflow-wrap: anywhere;
     font-size: clamp(1.1rem, 3vw, 3rem)
+}
+
+.contact-row a span {
+    color: var(--red)
 }
 
 @media (max-width: 700px) {

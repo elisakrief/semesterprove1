@@ -5,6 +5,9 @@
     --button: #b51c26;
     --cream: #faf8f5;
     --ink: #000;
+    --muted-ink: #00000080;
+    --nav-underline: #c7212e;
+    --project-heading: #050505;
     --line: #d5c9c1;
     --page-pad: clamp(20px, 2.25vw, 40px)
 }
@@ -114,7 +117,11 @@ main {
 }
 
 .content-section h2 {
-    color: var(--red)
+    color: var(--ink)
+}
+
+.content-section .eyebrow {
+    color: var(--muted-ink)
 }
 
 .section-body {

@@ -16,3 +16,234 @@
         scroll-behavior: auto !important
     }
 }
+
+/* Figma reveals 16 non-space characters over 1 s, then holds until the 2 s loop resets. */
+.screen-title .title-line:first-child > span:nth-child(1) {
+    animation: type-character-1 2s infinite;
+}
+@keyframes type-character-1 {
+    0%, 0% {
+        opacity: 0;
+    }
+    3.125%, 100% {
+        opacity: 1;
+    }
+}
+
+.screen-title .title-line:first-child > span:nth-child(2) {
+    animation: type-character-2 2s infinite;
+}
+@keyframes type-character-2 {
+    0%, 3.125% {
+        opacity: 0;
+    }
+    6.25%, 100% {
+        opacity: 1;
+    }
+}
+
+.screen-title .title-line:first-child > span:nth-child(3) {
+    animation: type-character-3 2s infinite;
+}
+@keyframes type-character-3 {
+    0%, 6.25% {
+        opacity: 0;
+    }
+    9.375%, 100% {
+        opacity: 1;
+    }
+}
+
+.screen-title .title-line:first-child > span:nth-child(4) {
+    animation: type-character-4 2s infinite;
+}
+@keyframes type-character-4 {
+    0%, 9.375% {
+        opacity: 0;
+    }
+    12.5%, 100% {
+        opacity: 1;
+    }
+}
+
+.screen-title .title-line:first-child > span:nth-child(5) {
+    animation: type-character-5 2s infinite;
+}
+@keyframes type-character-5 {
+    0%, 12.5% {
+        opacity: 0;
+    }
+    15.625%, 100% {
+        opacity: 1;
+    }
+}
+
+.screen-title .title-line:first-child > span:nth-child(6) {
+    animation: type-character-6 2s infinite;
+}
+@keyframes type-character-6 {
+    0%, 15.625% {
+        opacity: 0;
+    }
+    18.75%, 100% {
+        opacity: 1;
+    }
+}
+
+.screen-title .title-line:first-child > span:nth-child(7) {
+    animation: type-character-7 2s infinite;
+}
+@keyframes type-character-7 {
+    0%, 18.75% {
+        opacity: 0;
+    }
+    21.875%, 100% {
+        opacity: 1;
+    }
+}
+
+.screen-title .title-line:last-child > span:nth-child(1) {
+    animation: type-character-8 2s infinite;
+}
+@keyframes type-character-8 {
+    0%, 21.875% {
+        opacity: 0;
+    }
+    25%, 100% {
+        opacity: 1;
+    }
+}
+
+.screen-title .title-line:last-child > span:nth-child(2) {
+    animation: type-character-9 2s infinite;
+}
+@keyframes type-character-9 {
+    0%, 25% {
+        opacity: 0;
+    }
+    28.125%, 100% {
+        opacity: 1;
+    }
+}
+
+.screen-title .title-line:last-child > span:nth-child(3) {
+    animation: type-character-10 2s infinite;
+}
+@keyframes type-character-10 {
+    0%, 28.125% {
+        opacity: 0;
+    }
+    31.25%, 100% {
+        opacity: 1;
+    }
+}
+
+.screen-title .title-line:last-child > span:nth-child(4) {
+    animation: type-character-11 2s infinite;
+}
+@keyframes type-character-11 {
+    0%, 31.25% {
+        opacity: 0;
+    }
+    34.375%, 100% {
+        opacity: 1;
+    }
+}
+
+.screen-title .title-line:last-child > span:nth-child(5) {
+    animation: type-character-12 2s infinite;
+}
+@keyframes type-character-12 {
+    0%, 34.375% {
+        opacity: 0;
+    }
+    37.5%, 100% {
+        opacity: 1;
+    }
+}
+
+.screen-title .title-line:last-child > span:nth-child(6) {
+    animation: type-character-13 2s infinite;
+}
+@keyframes type-character-13 {
+    0%, 37.5% {
+        opacity: 0;
+    }
+    40.625%, 100% {
+        opacity: 1;
+    }
+}
+
+.screen-title .title-line:last-child > span:nth-child(7) {
+    animation: type-character-14 2s infinite;
+}
+@keyframes type-character-14 {
+    0%, 40.625% {
+        opacity: 0;
+    }
+    43.75%, 100% {
+        opacity: 1;
+    }
+}
+
+.screen-title .title-line:last-child > span:nth-child(8) {
+    animation: type-character-15 2s infinite;
+}
+@keyframes type-character-15 {
+    0%, 43.75% {
+        opacity: 0;
+    }
+    46.875%, 100% {
+        opacity: 1;
+    }
+}
+
+.screen-title .title-line:last-child > span:nth-child(9) {
+    animation: type-character-16 2s infinite;
+}
+@keyframes type-character-16 {
+    0%, 46.875% {
+        opacity: 0;
+    }
+    50%, 100% {
+        opacity: 1;
+    }
+}
+
+@keyframes marquee-left {
+    to {
+        transform: translateX(-33.333333%);
+    }
+}
+
+@keyframes marquee-right {
+    from {
+        transform: translateX(-33.333333%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes phone-ring {
+    0%, 100% {
+        transform: rotate(0);
+    }
+    12.5%, 37.5%, 62.5%, 87.5% {
+        transform: rotate(2.35deg);
+    }
+    25%, 50%, 75% {
+        transform: rotate(-2.35deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home-page .screen-title .title-line > span {
+        opacity: 1;
+        animation: none;
+    }
+    .home-page .marquee-track,
+    .home-page .phone-receiver {
+        animation: none !important;
+    }
+}
