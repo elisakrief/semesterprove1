@@ -1,3 +1,125 @@
 .page-intro h1 {
     color: var(--ink)
 }
+
+.experience-page .page-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    column-gap: 60px;
+    min-height: 355px;
+    padding: 70px 32px 55px;
+}
+
+.experience-page .page-intro .eyebrow {
+    grid-column: 1 / -1;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.experience-page .page-intro h1 {
+    margin: 0;
+    font-size: 121px;
+    line-height: 1.01;
+}
+
+.experience-page .page-intro p:last-child {
+    grid-column: 2;
+    align-self: center;
+    margin: 0;
+    font-size: 25px;
+    line-height: 1.4;
+}
+
+.experience-page .content-section {
+    grid-template-columns: minmax(0, 510px) minmax(0, 1fr);
+    gap: 70px;
+    margin: 0 32px;
+    padding: 44px 0 70px;
+}
+
+.experience-page .content-section h2 {
+    font-size: 76px;
+    line-height: 1.03;
+}
+
+.experience-page .section-body {
+    font-size: 25px;
+    line-height: 1.4;
+}
+
+.experience-page .section-body h3 {
+    margin: 0 0 18px;
+    font-size: 32px;
+    line-height: 1.06;
+}
+
+.experience-page .section-body p + h3 {
+    margin-top: 68px;
+}
+
+.experience-page .text-link {
+    font-size: 23px;
+}
+
+@media (max-width: 700px) {
+    .experience-page .page-intro {
+        display: block;
+        min-height: 0;
+        padding: 24px 20px;
+    }
+
+    .experience-page .page-intro .eyebrow {
+        margin-bottom: 16px;
+        font-size: 13px;
+    }
+
+    .experience-page .page-intro h1 {
+        margin-bottom: 16px;
+        font-size: 42px;
+    }
+
+    .experience-page .page-intro p:last-child {
+        font-size: 17px;
+        line-height: 1.45;
+    }
+
+    .experience-page .content-section {
+        display: block;
+        margin: 0;
+        padding: 24px 20px;
+    }
+
+    .experience-page .content-section .eyebrow {
+        font-size: 13px;
+    }
+
+    .experience-page .content-section h2 {
+        margin-bottom: 16px;
+        font-size: 32px;
+        line-height: 1.03;
+    }
+
+    .experience-page .section-body {
+        font-size: 17px;
+        line-height: 1.45;
+    }
+
+    .experience-page .section-body h3 {
+        margin: 0 0 16px;
+        font-size: 23px;
+    }
+
+    .experience-page .section-body h3:first-child {
+        font-family: Inter, Arial, sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .experience-page .section-body p + h3 {
+        margin-top: 16px;
+    }
+
+    .experience-page .text-link {
+        font-size: 17px;
+    }
+}

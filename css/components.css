@@ -10,7 +10,7 @@
     max-width: 1440px;
     margin: auto;
     padding: 0 var(--page-pad);
-    min-height: 90px;
+    min-height: 66px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -35,7 +35,7 @@
 }
 
 .nav-links a {
-    font-size: clamp(.9rem, 1.45vw, 1.3rem);
+    font-size: clamp(.9rem, 1.3vw, 1.2rem);
     padding: 10px 0;
     border-bottom: 2px solid transparent
 }
@@ -315,6 +315,7 @@
 
 @media (max-width: 700px) {
     .site-header nav {
+        position: relative;
         display: block;
         min-height: 115px;
         padding-top: 10px
@@ -334,6 +335,12 @@
     .nav-links a {
         font-size: 13px;
         white-space: nowrap
+    }
+
+    .nav-links a[href="contact.html"] {
+        position: absolute;
+        top: 16px;
+        right: var(--page-pad);
     }
 
     .footer-inner {

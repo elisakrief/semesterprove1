@@ -24,6 +24,8 @@ De seneste Figma-farver er anvendt særskilt for overskrifter, labels, navigatio
 
 Originale Figma-billeder og SVG'er ligger i `images/`. Billedplaceringer og beskæringer i cases kræver stadig fuld
 visuel sammenligning ved desktop og mobil.
+Magasin Flowers-filmen ligger lokalt i `videos/magasin-flowers.mp4` (H.264/AAC, 1080 × 1920 px, 36 sekunder).
+Den afspilles i casen med browserens videokontroller og bruger `images/flowers-storefront.png` som forsidebillede.
 Forsidens retro computer er
 `images/b4ca2686efd98692.png`. Forsidens tre projektmapper bruger de kontrollerede Figma-billeder
 `images/c631d52ec2d0168d.png`, `images/flowers-storefront.png` og `images/51eeaed130a54692.png`.
@@ -42,6 +44,6 @@ HTML-filer, når fælles tekst eller links ændres.
 
 ## Før publicering
 
-Bekræft offentligt domæne før canonical URL, sitemap og robots.txt opdateres. Gennemgå alle billeder, de præcise
-originale medieplaceringer og eventuelle filmfiler. Der mangler en fuld Chrome-gennemgang af alle sider og bredder samt
+Bekræft offentligt domæne før canonical URL, sitemap og robots.txt opdateres. Gennemgå alle billeder og de præcise
+originale medieplaceringer. Der mangler en fuld Chrome-gennemgang af alle sider og bredder samt
 bekræftede lokale Cal Sans- og Inter-filer. Eksterne case-links bruger de destinationsadresser, der findes i Figma.
