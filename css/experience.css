@@ -8,8 +8,11 @@
     display: grid;
     grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
     column-gap: 60px;
+    align-items: center;
     min-height: 355px;
-    padding: 70px 32px 55px;
+    margin: 0 32px;
+    padding: 70px 0 55px;
+    border-bottom: 1px solid var(--line);
 }
 
 .experience-page .page-intro .eyebrow {
@@ -26,10 +29,14 @@
 
 .experience-page .page-intro p:last-child {
     grid-column: 2;
-    align-self: center;
-    margin: 0;
-    font-size: 25px;
+    max-width: 390px;
+    margin: 16px 0 0;
+    font-size: 22px;
     line-height: 1.4;
+}
+
+.experience-page .page-intro + .content-section {
+    border-top: 0;
 }
 
 .experience-page .content-section {
@@ -67,7 +74,8 @@
     .experience-page .page-intro {
         display: block;
         min-height: 0;
-        padding: 24px 20px;
+        margin: 0 20px;
+        padding: 24px 0;
     }
 
     .experience-page .page-intro .eyebrow {
@@ -81,6 +89,7 @@
     }
 
     .experience-page .page-intro p:last-child {
+        margin: 0;
         font-size: 17px;
         line-height: 1.45;
     }

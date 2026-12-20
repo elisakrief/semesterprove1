@@ -317,29 +317,32 @@
     .site-header nav {
         position: relative;
         display: block;
-        min-height: 115px;
-        padding-top: 10px
+        min-height: 98px;
+        padding-top: 6px
     }
 
     .brand {
         display: block;
-        height: 54px
+        height: 49px
     }
 
     .nav-links {
         border-top: 1px solid var(--line);
+        margin-top: -6px;
+        padding-top: 10px;
         justify-content: space-between;
         gap: 6px
     }
 
     .nav-links a {
         font-size: 13px;
+        padding: 6px 0;
         white-space: nowrap
     }
 
     .nav-links a[href="contact.html"] {
         position: absolute;
-        top: 16px;
+        top: 12px;
         right: var(--page-pad);
     }
 

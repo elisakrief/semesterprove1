@@ -297,10 +297,6 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
     font-synthesis: none
 }
 
-.home-page .nav-links a {
-    font-size: 21px
-}
-
 /* Home typography measured against Figma's 1440 px desktop frame. */
 .home-page .home-intro h2 {
     font-size: 110px;
@@ -343,7 +339,20 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
 }
 
 .home-page .project-panel .button {
+    position: relative;
     font-size: 29px
+}
+
+.home-page .project-panel .button::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 1px;
+    height: 2px;
+    background: currentColor;
+    opacity: 0;
+    pointer-events: none
 }
 
 .home-page .skills h2 {
@@ -360,7 +369,7 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
     font-weight: 500
 }
 
-.mobile-film-placeholder {
+.mobile-film-frame {
     display: none
 }
 
@@ -525,7 +534,7 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
 
     .home-page .folder-corner-top {
         left: 11px;
-        top: 32px;
+        top: 20px;
         transform: scaleY(-1)
     }
 
@@ -654,26 +663,17 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
 
 @media (min-width: 701px) and (hover: hover) and (pointer: fine) {
     .home-page .project-panel .button:hover {
-        background: transparent;
-        text-decoration: underline
+        background: transparent
+    }
+
+    .home-page .project-panel .button:hover::after {
+        right: -8px;
+        opacity: 1
     }
 }
 
 @media (max-width: 700px) {
     /* Home typography measured against Figma's 430 px mobile frame. */
-    .home-page .brand {
-        font-size: 29px
-    }
-
-    .home-page .nav-links a {
-        font-size: 15px;
-        font-weight: 600
-    }
-
-    .home-page .nav-links a:last-child {
-        font-size: 16px
-    }
-
     .home-page .home-intro h2 {
         font-size: 34px
     }
@@ -737,7 +737,8 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
 
     .home-page .project-panel .eyebrow {
         font-size: 13px;
-        line-height: 1.3
+        line-height: 1.3;
+        color: var(--ink)
     }
 
     .home-page .project-panel h3 {
@@ -762,31 +763,19 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
         display: none
     }
 
-    .home-page .mobile-film-placeholder {
+    .home-page .mobile-film-frame {
         display: flex;
         justify-content: center;
         height: 288px;
         background: #f4e4db
     }
 
-    .home-page .mobile-film-placeholder::after {
-        content: '';
+    .home-page .mobile-project-film {
         width: 162px;
         height: 288px;
         border-radius: 22px;
-        background: #f4e4db url('../images/flowers-film-still.png') center / cover no-repeat;
+        object-fit: cover;
         box-shadow: 0 5px 9px #2e0a052b
-    }
-}
-
-@media (max-width: 360px) {
-    .home-page .nav-links {
-        gap: 4px
-    }
-
-    .home-page .nav-links a,
-    .home-page .nav-links a:last-child {
-        font-size: 13px
     }
 }
 
@@ -815,10 +804,6 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
     display: none;
 }
 
-.home-page .brand span {
-    color: #000;
-}
-
 .home-page .home-intro {
     min-height: 343px;
     padding: 66px 32px 53px max(32px, calc((100vw - 1202px) / 2));
@@ -844,6 +829,10 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
 
 .home-page .intro-star {
     color: var(--red);
+}
+
+.home-page .intro-star-mobile {
+    display: none;
 }
 
 .home-page .home-intro p {
@@ -1096,8 +1085,21 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
     }
 
     .home-page .home-intro h2 {
-        font-size: 40px;
+        font-size: clamp(20px, 9vw, 40px);
         line-height: 1.03;
+        white-space: nowrap;
+    }
+
+    .home-page .home-intro h2 > span {
+        display: inline;
+    }
+
+    .home-page .intro-star-desktop {
+        display: none;
+    }
+
+    .home-page .intro-star-mobile {
+        display: inline;
     }
 
     .home-page .home-intro p {
@@ -1109,10 +1111,11 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
     }
 
     .home-page .home-intro .button {
-        width: auto;
+        width: 100%;
         margin: 0;
-        padding: 7px 10px;
-        min-height: 0;
+        padding: 14px;
+        min-height: 50px;
+        line-height: normal;
         font-size: 17px;
     }
 
@@ -1145,7 +1148,7 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
         display: none;
     }
 
-    .home-page .mobile-film-placeholder {
+    .home-page .mobile-film-frame {
         background: #e9e3da;
     }
 
@@ -1154,9 +1157,12 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
         padding: 0;
         background: transparent;
         color: #000;
-        text-decoration: underline;
         align-self: flex-start;
         font-size: 16px;
+    }
+
+    .home-page .project-panel .button::after {
+        opacity: 1;
     }
 
     .home-page .skills {
@@ -1182,28 +1188,6 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
 }
 
 @media (min-width: 701px) and (max-width: 900px) {
-    .home-page .site-header nav {
-        display: block;
-        min-height: 115px;
-        padding-top: 10px;
-    }
-
-    .home-page .brand {
-        display: block;
-        height: 54px;
-    }
-
-    .home-page .nav-links {
-        justify-content: space-between;
-        gap: 12px;
-        border-top: 1px solid var(--line);
-    }
-
-    .home-page .nav-links a {
-        font-size: clamp(13px, 1.8vw, 20px);
-        white-space: nowrap;
-    }
-
     .home-page .home-intro {
         display: block;
         min-height: 0;

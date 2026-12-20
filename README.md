@@ -35,9 +35,8 @@ hjørner hedder `folder-corner-blue*.svg`, `folder-corner-updated-green*.svg` og
 angiver 20 sekunder for det øverste bånd; det nederste bånds 26 sekunder er en vurdering, da præcis timing ikke
 fremgik af Figma-data.
 
-Mobilvisningens Magasin Flowers-filmfelt er tomt i den nuværende Figma-ramme. Det er markeret som placeholder i
-`index.html`. `images/flowers-film-still.png` er en ensfarvet midlertidig PNG på 162 × 288 px. Erstat filen med det
-endelige stillbillede i samme format og størrelse uden kodeændringer. Det originale stillbillede mangler endnu.
+Mobilvisningens Magasin Flowers-mappe afspiller også `videos/magasin-flowers.mp4` i et lodret videofelt på 162 × 288 px.
+Videoen hentes først ved afspilning og bruger `images/flowers-storefront.png` som forsidebillede.
 
 Kontaktoplysninger findes i `contact.html` og footer i alle sider. Navigation og footer skal opdateres i de enkelte
 HTML-filer, når fælles tekst eller links ændres.

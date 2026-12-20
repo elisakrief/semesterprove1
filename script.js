@@ -3,8 +3,13 @@ for (const tab of tabs) {
     tab.addEventListener('click', () => {
         for (const item of tabs) {
             const selected = item === tab;
+            const panel = document.getElementById(item.getAttribute('aria-controls'));
+            if (!selected) {
+                const video = panel.querySelector('video');
+                if (video) video.pause();
+            }
             item.setAttribute('aria-selected', String(selected));
-            document.getElementById(item.getAttribute('aria-controls')).hidden = !selected;
+            panel.hidden = !selected;
         }
     });
     tab.addEventListener('keydown', (event) => {

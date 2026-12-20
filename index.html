@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="css/components.css">
     <link rel="stylesheet" href="css/home.css">
     <link rel="stylesheet" href="css/animations.css">
+    <link rel="icon" type="image/png" href="/images/favicon.png">
     <script src="script.js" defer></script>
 </head>
 <body class="home-page">
@@ -27,7 +28,7 @@
     </nav>
 </header>
 <main id="introduction">
-    <section class="home-intro"><h2><span>Nice to <span class="intro-star">✱</span></span><span>meet you</span></h2>
+    <section class="home-intro"><h2><span>Nice to <span class="intro-star intro-star-desktop" aria-hidden="true">✱</span></span> <span>meet you <span class="intro-star intro-star-mobile" aria-hidden="true">✱</span></span></h2>
         <p>I’m Elisa, a multimedia design student based in Copenhagen with a background in social media marketing and
             e-commerce. I love working with brand identity, visual communication and creative campaigns.</p><a
                 class="button" href="about.html">More about me <span>↗</span></a></section>
@@ -53,8 +54,13 @@
                 </article>
                 <article class="project-panel" id="project-flowers" role="tabpanel" aria-labelledby="tab-flowers"><div class="project-visual"><img
                         src="images/flowers-storefront.png" alt="Flowers Copenhagen storefront" loading="lazy" width="720" height="1280"></div>
-                    <!-- The mobile film still is blank in the supplied Figma frame. -->
-                    <div class="mobile-film-placeholder" aria-hidden="true"></div>
+                    <div class="mobile-film-frame">
+                        <video class="mobile-project-film" controls preload="none" playsinline
+                               poster="images/flowers-storefront.png" width="1080" height="1920"
+                               aria-label="Magasin Flowers film">
+                            <source src="videos/magasin-flowers.mp4" type="video/mp4">
+                        </video>
+                    </div>
                     <div><p class="eyebrow">CLIENT PROJECT / 2026</p>
                         <h3>Magasin Flowers</h3>
                         <p>Social media &amp;<br class="desktop-description-break"> video production</p><a class="button" href="magasin-flowers.html">View
