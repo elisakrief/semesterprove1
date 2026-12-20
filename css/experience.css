@@ -1,7 +1,9 @@
 .page-intro h1 {
     color: var(--ink)
 }
-
+.intro-star {
+    color: var(--red);
+}
 .experience-page .page-intro {
     display: grid;
     grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);

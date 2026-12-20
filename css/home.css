@@ -949,11 +949,11 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
 }
 
 .home-page .tools-banner {
-    height: 86px;
+    height: 70px;
     padding: 0;
     background: var(--red);
-    font-size: 32px;
-    line-height: 86px;
+    font-size: 28px;
+    line-height: 70px;
 }
 
 .home-page .tools-banner .marquee-track {
@@ -962,7 +962,7 @@ body:has(.home-hero) > main, body:has(.home-hero) > .site-footer {
 
 .home-page .disciplines-banner {
     margin-top: 34px;
-    font-size: 22px;
+    font-size: 28px;
     font-weight: 500;
     line-height: 1.5;
 }
